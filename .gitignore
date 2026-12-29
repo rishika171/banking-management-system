@@ -1,3 +1,6 @@
 ﻿*.dll
 *.exe
-tempCodeRunnerFile*n__pycache__/
+*.so
+tempCodeRunnerFile*
+__pycache__/
+
